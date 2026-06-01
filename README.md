@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Cindy 👋
 
-<!--
-**cindy-purity/CINDY-PURITY** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a data analyst based in Nairobi, Kenya, with a background in project management. I work at the intersection of data and people, turning messy datasets into clear insights that help organizations make better decisions.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I Work With
+
+- **Languages:** Python, SQL
+- **Libraries:** pandas, NumPy, Matplotlib
+- **Tools:** Excel, Google Sheets, Jupyter Notebook, DataLab
+- **Project Management:** Asana, ClickUp
+
+---
+
+## Featured Projects
+
+### 🏨 [Ancillary Revenue Analysis - Solstice Opal Hotel](https://github.com/cindy-purity/Ancillary-Revenue-Analysis-)
+Analyzed guest spending patterns across spa, dining, and activities to identify the highest-value segments and surface revenue opportunities. Built using Python and pandas across three joined datasets.
+
+---
+
+## Certifications
+
+- DataCamp Associate Data Analyst
+- DataCamp Data Analyst
+- BSc Project Management, JKUAT
+
+---
+
+## A Little About Me
+
+I believe good analysis tells a story. I care about doing careful, honest work, cleaning the data properly, asking the right questions, and communicating findings in a way that actually gets used.
+
+---
+
+## Let's Connect
+
+[LinkedIn](https://www.linkedin.com/in/cindy-purity) | Nairobi, Kenya
